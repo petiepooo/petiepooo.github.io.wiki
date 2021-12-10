@@ -1,1 +1,1 @@
-Welcome to the petiepooo.github.com wiki!
+Welcome to the petiepooo.github.io wiki!
